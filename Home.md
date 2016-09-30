@@ -5,6 +5,7 @@ Notes:
 
 09/30/2016
 Data entry links are now live and data ready to be entered. 
+[Data Entry Links](https://github.com/kgilds/getReal20162017/wiki/Data-Entry-Links)
 
 08/21/2016: Cross checked paper surveys with Qualtrics before final link send. 
 
