@@ -3,6 +3,12 @@ Welcome to the getReal20162017 wiki!
 
 Notes:
 
+10/23/2016
+
+Next step is for relevant data is download to dropbox folder #todo
+
+Working on automated workflow; download csv file; script to read csv file and triggers data management scripts and status report script to run.
+
 09/30/2016
 Data entry links are now live and data ready to be entered. 
 [Data Entry Links](https://github.com/kgilds/getReal20162017/wiki/Data-Entry-Links)
