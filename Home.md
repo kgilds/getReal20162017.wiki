@@ -8,6 +8,8 @@ Notes:
 
 Nearly finished q1_dm; need grep to excluded non reading grades; update status report to include q1
 
+critical thinking does not count as a reading. 
+
 10/23/2016
 
 
