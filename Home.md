@@ -3,9 +3,15 @@ Welcome to the getReal20162017 wiki!
 
 Notes:
 
+
+11/15/2016
+
+Nearly finished q1_dm; need grep to excluded non reading grades; update status report to include q1
+
 10/23/2016
 
-Next step is for relevant data is download to dropbox folder #todo
+
+Next step is for relevant data is download to dropbox folder #todo--This step has been completed. 
 
 Working on automated workflow; download csv file; script to read csv file and triggers data management scripts and status report script to run.
 
