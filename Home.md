@@ -4,7 +4,13 @@ Welcome to the getReal20162017 wiki!
 Notes:
 
 12/23/2016
-Radial buttons for data entry did not work as planned. Immediate solution was to place the I did not mean to select this option. Look at other options. 
+
+1. Radial buttons for data entry did not work as planned. Immediate solution was to place the I did not mean to select this option. Look at other options. 
+2. council added q1 to q2; kind of your fault. #todo
+3. Grade_avg
+group_by(girl_code)
+summarise(reading_avg) do not use reading_avg use grade and if you summarize by girl_code that will give you the gpa. same difference and safer. 
+
 11/15/2016
 
 Nearly finished q1_dm; need grep to excluded non reading grades; update status report to include q1
