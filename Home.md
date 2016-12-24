@@ -3,7 +3,8 @@ Welcome to the getReal20162017 wiki!
 
 Notes:
 
-
+12/23/2016
+Radial buttons for data entry did not work as planned. Immediate solution was to place the I did not mean to select this option. Look at other options. 
 11/15/2016
 
 Nearly finished q1_dm; need grep to excluded non reading grades; update status report to include q1
