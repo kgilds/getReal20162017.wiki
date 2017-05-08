@@ -3,6 +3,20 @@ Welcome to the getReal20162017 wiki!
 
 Notes:
 
+05/07/2017: 
+
+
+Spent a lot of time trying to figure out q3 and how to analyze the data; gather, and melt do not seem to give me what I want. I need each time series to go into its own column. could filter out and merge back in. Rbind 
+
+* Worked on Q3 data management; downloaded data and completed data management scripts; updated status report
+
+05/06/2017: Status Report
+fixed up status report; split survey data from academic data. 
+
+04/09/2017:
+Dealing with semester and quarter grader in time period 2 is terrible. It is terrbily confusing to extract out and put back in; so I put everything in the database and at the time of the report it averages the grade pts and then calculate the difference. 
+
+
 12/23/2016
 
 1. Radial buttons for data entry did not work as planned. Immediate solution was to place the I did not mean to select this option. Look at other options. 
