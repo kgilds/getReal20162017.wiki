@@ -2,6 +2,11 @@ Welcome to the getReal20162017 wiki!
 
 
 Notes:
+05/14/2017
+* Tropical Council q1 data was missing. added script to data load to render that the q1_tropical.rmd file to run after the q1_dm file. It seems to have resolved.
+
+   * need to send updated status report. 
+
 
 05/12/2017
 * putting all the quarters together is feasible but analying the way I wanted was not. Developed script to merge the quarter grades together. The challenge is that this will be an evolving script the basic premise is below. Need to create a new script because for grades you are averaging 
