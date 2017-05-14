@@ -3,6 +3,17 @@ Welcome to the getReal20162017 wiki!
 
 Notes:
 
+05/12/2017
+* putting all the quarters together is feasible but analying the way I wanted was not. Developed script to merge the quarter grades together. The challenge is that this will be an evolving script the basic premise is below. Need to create a new script because for grades you are averaging 
+
+* Q1 to Q4
+* Q1 to Q3
+* Q1 to Q2
+* Q2 to Q4
+* Q2 to Q3
+* Q3 to Q4
+
+
 05/07/2017: 
 
 
