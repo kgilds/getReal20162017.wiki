@@ -4,6 +4,33 @@ Welcome to the getReal20162017 wiki!
 Notes:
 
 05/21/2017:
+
+Grade Matching Methodology:
+The goal is to prioritize baseline to final grade. Q1 is the priority baseline. What we will have is  a Q1 run. It will start out as matching
+Priority Listing
+
+The first priority
+Q1-Q4
+Q1-Q3
+Q1-Q2
+This is what will be called a Run or in this case the Q1 run.
+
+The second priority is this
+
+Q2-Q4
+Q2-Q3
+
+This will be called the Q2 Run. 
+
+The script is set up current for this set up 
+
+Q1-Q3
+Q1-Q2
+Q2-Q3
+
+As there is no Q4 grades to match. Could you add some test data? You could also test out the scripts to run on added data entry. 
+
+
 Worked on survey matches. This script pulls from the pre and post survey for each outcome measures; adds a year_id; merges pre and post cleans it up and does a quick analysis to add success variable. This preps it to add to the database with the history of the matches ie (hr_history). The success variable makes it easier to work with dplyr. 
 
 05/14/2017
