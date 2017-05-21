@@ -2,6 +2,10 @@ Welcome to the getReal20162017 wiki!
 
 
 Notes:
+
+05/21/2017:
+Worked on survey matches. This script pulls from the pre and post survey for each outcome measures; adds a year_id; merges pre and post cleans it up and does a quick analysis to add success variable. This preps it to add to the database with the history of the matches ie (hr_history). The success variable makes it easier to work with dplyr. 
+
 05/14/2017
 * Tropical Council q1 data was missing. added script to data load to render that the q1_tropical.rmd file to run after the q1_dm file. It seems to have resolved.
 
